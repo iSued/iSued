@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero.svg" alt="Senior Full-Stack AI Engineer: a train crossing a bridge over a mountain lake, with a crab on the shore" width="100%">
+  <img src="./hero.svg" alt="Senior Full-Stack AI Engineer: a developer and a crab overlooking a lake, a hilltop castle and mountains at sunset" width="100%">
 </p>
 
 # Hi, I'm Sued
